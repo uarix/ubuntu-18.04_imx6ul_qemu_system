@@ -1,13 +1,13 @@
 #各个文件以及目录作用介绍(部分重要内容介绍)
 ```
-ubuntu-18.04_imx6ul_qemu_system     // ubuntu-16.04环境下运行qemu imx6ul需要的所有文件夹
-    ├── imx6ul-system-image         // 镜像文件
-    │   ├── 100ask_imx6ul_qemu.dtb  // 设备树文件
+ubuntu-18.04_imx6ul_qemu_system     // ubuntu-18.04环境下运行qemu imx6ul需要的所有文件夹
+    ├── imx6ull-system-image        // 镜像文件
+    │   ├── 100ask_imx6ull_qemu.dtb // 设备树文件
     │   ├── zImage                  // 内核镜像文件          
     │   └── rootfs.img              // 文件系统镜像文件
-    ├── qemu-imx6ul-gui.sh          // 显示GUI的运行脚本，支持 100ask(百问网虚拟板子), fire(野火), atk(正点原子) 三家板子
-    ├── qemu-imx6ul-nogui.sh        // 不显示GUI的运行脚本 
-    ├── qemu-system-arm             // qemu模拟器软件
+    ├── qemu-imx6ull-gui.sh         // 显示GUI的运行脚本，支持 100ask(百问网虚拟板子), fire(野火), atk(正点原子) 三家板子
+    ├── qemu-imx6ull-nogui.sh       // 不显示GUI的运行脚本 
+    ├── qemu                        // qemu模拟器软件
     │   ├── bin                     // bin文件
     │   └── etc                     // 板子图片及生成的逻辑分析仪文件
     ├── README.en                   // 英文版使用介绍    
@@ -19,10 +19,10 @@ ubuntu-18.04_imx6ul_qemu_system     // ubuntu-16.04环境下运行qemu imx6ul需
 > 下载安装包后,上传到虚拟机系统，使用如下命令进行解压缩
 
 ```tar -xvf weidongshan-ubuntu-18.04_imx6ul_qemu_system-release.tgz ```
-让后进入<code>ubuntu-16.04_imx6ul_qemu_system</code>目录执行如下操作
+然后进入<code>ubuntu-18.04_imx6ul_qemu_system</code>目录执行如下操作
 
 
-1.首次运行需要安装SDL环境以及解压文件系统镜像:<br>
+1.首次运行需要安装SDL环境:<br>
 - 使用脚本自动解压安装<br>
 ```$ ./install_sdl.sh ``` // 提示输入用户密码，等待安装完成 
 
